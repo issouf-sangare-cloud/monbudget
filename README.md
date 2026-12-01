@@ -33,3 +33,19 @@ La synchronisation de cette première version utilise une stratégie simple de v
 - Les valeurs des investissements sont saisies manuellement ; aucun cours de marché n'est récupéré.
 - Les données importées remplacent les données locales après confirmation.
 - Les virements entre comptes, les dettes détaillées et les exports PDF/Excel pourront être ajoutés dans une version ultérieure.
+
+
+## Mise à jour Statistiques
+- Ajout d'un onglet Statistiques avec filtre de période.
+- Indicateurs calculés à partir des opérations, de l'épargne, des investissements, des actifs et dettes renseignés.
+- Graphiques de flux financiers et répartition des dépenses.
+- Suivi des budgets par catégorie et conseils automatiques.
+- Les chiffres de l'interface proviennent des données enregistrées dans l'application.
+
+
+## Harmonisation des couleurs
+- Revenus : vert.
+- Dépenses : rouge corail.
+- Épargne : bleu.
+- Investissements : violet.
+- Le code couleur est appliqué aux indicateurs, graphiques, icônes et suivis correspondants.
